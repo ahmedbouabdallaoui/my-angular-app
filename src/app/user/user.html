@@ -1,0 +1,7 @@
+<ul>
+  @for (user of users; track user.id) {
+    <li>#{{ user.id }} — {{ user.name }}</li>
+  } @empty {
+    <li>No users.</li>
+  }
+</ul>
